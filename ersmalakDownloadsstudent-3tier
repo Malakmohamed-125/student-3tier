@@ -1,0 +1,11 @@
+[33mcommit 0149fb4aa29f0ef102f79783ecd27a75dd3ee464[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: Malakmohamed-125 <malak.mohamed05@eng-st.cu.edu.eg>
+Date:   Sun Apr 26 07:51:49 2026 +0300
+
+    Student records 3-tier app
+
+ .gitignore           |   4 [32m++[m
+ backend/index.js     |  74 [32m++++++++++++++++++++++[m
+ backend/package.json |  13 [32m++++[m
+ frontend/src/App.js  | 170 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ 4 files changed, 261 insertions(+)
